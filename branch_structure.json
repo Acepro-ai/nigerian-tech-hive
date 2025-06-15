@@ -1,0 +1,15 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "ft/updates",
+    "main"
+  ],
+  "parent": {
+    "ft/updates": "main",
+    "main": null
+  },
+  "order": [
+    "main",
+    "ft/updates"
+  ]
+}
